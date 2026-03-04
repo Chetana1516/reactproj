@@ -36,3 +36,42 @@
     transform: rotate(360deg);
   }
 }
+
+/* Navbar container */
+.nav {
+  background-color: yellow;   /* Dark header */
+  padding: 0.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Navigation list */
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;   /* spacing between items */
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation items */
+.nav ul li {
+  color: #ecf0f1;   /* light text */
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav ul li:hover {
+  color: #f39c12;   /* highlight color */
+}
+
+/* Active item (optional) */
+.nav ul li.active {
+  border-bottom: 2px solid #f39c12;
+  padding-bottom: 2px;
+}
